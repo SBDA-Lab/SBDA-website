@@ -48,6 +48,9 @@ const Navbar = () => {
             <li className="nav-link">
               <Link to="/contact">Contact</Link>
             </li>
+            <li className="nav-link">
+              <Link to="/blogs">Blogs</Link>
+            </li>
           </ul>
         </div>
         <div className="hamburger" onClick={toggleSidebar}>
@@ -68,6 +71,7 @@ const Navbar = () => {
         <Link to="/publications" onClick={toggleSidebar}>Publications</Link>
         <Link to="/products" onClick={toggleSidebar}>Products</Link>
         <Link to="/contact" onClick={toggleSidebar}>Contact</Link>
+        <Link to="/blogs" onClick={toggleSidebar}>Blogs</Link>
       </div>
     </>
   );
