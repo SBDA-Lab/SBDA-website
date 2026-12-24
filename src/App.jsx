@@ -18,6 +18,8 @@ import Products from "./components/pages/products";
 import Teams from "./components/pages/Teams";
 import "./App.css";
 import Top from "./components/Top";
+import Blogs from "./components/pages/Blogs";
+import BlogPost from "./components/pages/BlogPost";
 
 const AppContent = () => {
   let heroData = [
@@ -62,6 +64,8 @@ const AppContent = () => {
         <Route path="/products" element={<Products></Products>} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/teams" element={<Teams />} />
+        <Route path="/blogs" element={<Blogs />} />
+        <Route path="/blogs/:id" element={<BlogPost />} />
       </Routes>
     </div>
   );
